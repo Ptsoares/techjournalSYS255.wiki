@@ -5,3 +5,11 @@ The goal of this lab is to begin setup and configuration of two virtual machines
 # Problems and Troubleshooting 
 
 # Tech Journal Questions: 
+## Consider this lab.  What technical terms or steps were you unfamiliar with?  Provide at least 3 examples:
+* 
+* 
+* 
+## Relevant Technology Terms & Their Background (3):
+* 
+* 
+* 
