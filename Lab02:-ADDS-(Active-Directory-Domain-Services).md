@@ -3,3 +3,4 @@ The goal of this lab was to configure a DNS server so that it interacts with the
 # Useful Commands and Instructions
 # Problems and Troubleshooting
 # Tech Journal Questions:
+## Explore Active Directory and DNS, and a number of related tech terms.
