@@ -1,15 +1,22 @@
 # Lab Summary 
 The goal of this lab is to begin setup and configuration of two virtual machines for the class, specifically the PfSense firewall and the workstation (in other words, the LAN and WAN will be separated by the firewall). 
 # Useful Commands and Instructions 
+* It is imperative to ensure that the MAC addresses for the network adapters match between the Vsphere client and the firewall
+* Make sure that the WAN is outward facing and the LAN is inward facing (em0 and em1, respectively)
+* Hostname in the workstation should be changed from its default
+* It is necessary to setup a local administrator account for the setup process
+* Utilize the command prompt to ensure proper progress during the setup process
+* At this point the default gateway and the DNS server share the same IP address
+* Names aren't as important as long as they remain logical and are consistently applied during setup
 
 # Problems and Troubleshooting 
-
+I faced a couple of speedbumps trying to navigate to menus which weren't explicitly accessible through the lab directions, however I used some quick research and peer consultation to resolve those issues and move forward with the lab.
 # Tech Journal Questions: 
 ## Consider this lab.  What technical terms or steps were you unfamiliar with?  Provide at least 3 examples:
-* 
-* 
-* 
+* em0 and em1 (used to identify interfaces) were unfamiliar terms to me. After looking it up and reading further into the lab, em0 is the external network interface whereas em1 is the internal network interface.
+* In the past I’ve gone and changed user permissions before, but I hadn’t ever added a new administrator account before. This process was new to me, however once I looked at the instructions it actually appeared fairly straightforward. The one piece of information that was confusing to me was what I entered into the search bar to get to account system settings “lusrmgr.msc”. I looked it up, and it stands for Local User and Group Management (a Windows console). I am not very comfortable with the shorthand used in IT (for example Linux), but it is something that I am working on.
+* Another aspect of the lab that required more time for me due to it being somewhat foreign was navigating to the IPv4 properties window through the control panel, since I usually just search things through the windows search bar. However, looking up “IPv4” or “Internet Protocol” didn’t get me fast access to the properties menu, as no results turned up. I consulted with Oliver and recalled Prof. Letourneau’s advice about looking in the control panel, and I eventually found what I was looking for.
 ## Relevant Technology Terms & Their Background (3):
-* 
-* 
-* 
+* Pipe (|) is a powerful tool used in Windows PowerShell scripting- it was used multiple times in the PowerShell scripting lecture to make life easier for those utilizing it correctly. According to c-sharp corner, it "take[s] the output of one command and pass it as the input to the next command". This allows multiple processes to be run using a single line of code, and can be far more efficient when you understand the flow of commands. Source: [PowerShell Pipeline](https://www.c-sharpcorner.com/article/understand-the-power-of-windows-powershell-pipeline/#:~:text=PowerShell%20Pipeline%20(%20%7C%20)-,Windows%20PowerShell%20pipeline%20allows%20us%20to%20join%20two%20or%20more,input%20to%20the%20next%20command.)
+* `export-csv` was a command utilized in the lecture to save data in a Comma Separated Value file, and this is a very helpful tool: exporting data through PowerShell allows the user to make records of services, processes, etc. I looked a little deeper into how this can be used, and it's possible to take data and export it into spreadsheets so that it is easier to read and save the data in the GUI as opposed to only viewing in the console. I referenced this source:[Exporting PowerShell Data](https://www.improvescripting.com/how-to-import-or-export-data-using-powershell/#:~:text=as%20data%20type-,Export%2FWrite%20Data%20From%20PowerShell%20Into%20CSV%20(Comma%20Separated%20Values,copy%20of%20the%20same%20file.&text=Here%20is%20the%20result%20of%20the%20export%20in%20the%20Excel%20sheet.)
+* `Get-Process` is essentially the terminal version of task manager- it shows you what processes are currently running on the system, and you can utilize it to start and stop the processes just like in task manager. The Windows documentation also specifies that program version information is accessible, which is helpful when determining if a process is out of date/in need of updating. `Get-Process` is highly customizable, and can be pipelined to sort data based on factors including priority, and provide information including owner identity and the process host. I referenced the following source: [Get-Process Microsoft Documentation](https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.management/get-process?view=powershell-7.1)
