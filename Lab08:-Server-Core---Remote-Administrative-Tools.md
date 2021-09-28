@@ -13,7 +13,8 @@ It was important that I payed close attention to which machine I was configuring
 
 # Tech Journal Questions 
 ### What did you learn new from this lab?
-
+I had never worked with `sconfig` before, and the process for editing network information (in addition to domain info, etc.) actually seems easier this way compared to using the GUI. This provided me with a good example of when the terminal is more efficient.
 ### What part of the lab caused you any problems?
-
+See "Problems and Troubleshooting".
 ### What additional questions do you have?
+Is there a limit to the number of replications of AD there are? Say you wanted 4+ backups of the systems spread out? 
