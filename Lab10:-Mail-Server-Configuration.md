@@ -81,10 +81,9 @@ IMAP uses ports 143, 220, and 993.
 # Problems and Troubleshooting 
 After editing the dovecot config file I needed to start the service- I couldn't find lines including some of the commands for the config file (2-5) so I added them at the bottom of the file and then tried running the commands in the resource mentioned above. "Command not found" was the result, so I figured the version was likely outdated and I tried what I knew to troubleshoot- I ran: `systemctl enable dovecot`, `systemctl start dovecot`, and `systemctl status dovecot -l` to start the service and check if it was running correctly. `systemctl status dovecot -l` demonstrated to me that "imaps" and "pop3s" are outdated and should be removed. In addition to this, `login_process_size` was also an outdated setting, and that also needed to be removed. I entered back into the config file, made the necessary edits, and then used `systemctl restart dovecot` to update my changes.
 # Tech Journal Questions 
-### What are the ports for POP3 and IMAP? 
-
 ### What problems did you encounter in this lab? 
-
-### What did you like the most and the least about this lab? 
-
+See "Problems and Troubleshooting".
 ### What questions do you have regarding SMTP, email, or this lab? 
+When I was setting up the MX record, I looked at the first entry field about child and parent domains, is this what the student accounts for champlain use? My email uses @**mymail**.champlain.edu, so is “mymail” an example of when you’d input something there?
+### What did you like the most and the least about this lab? 
+It was a little intimidating at first to navigate through a large amount of information with minimized guidance, and as a result it took much longer than usual to document my work effectively, since in the past I would save labs to my drive so that they could be used as future references. On the flip side of this, being put into a situation where I needed to be more independent, I was proud of myself when I was able to recall commands to try when the online resource did not work as planned- it showed me that I am indeed learning and internalizing how Linux works.
