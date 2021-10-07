@@ -3,8 +3,16 @@ Welcome to the techjournalSYS255 wiki!
 
 Helpful Notes (Separate from lab work):
 
-LINUX: 
+LINUX (CentOS): 
  
-`grep -v '^#' /etc/postfix/main.cf |grep '.'` filters out commented lines and spaces in the config file, making it easier to see applied changes and lines that the system doesn't ignore in the file.
+`grep -v '^#' /etc/postfix/main.cf |grep '.'` filters out commented lines and spaces in the config file, making it easier to see applied changes and lines that the system doesn't ignore in the file. 
+ 
+`egrep -i 'pop3|imap'` searches for multiple keywords in a case-insensitive manner ("pop3" and "imap" would be replaced with other search terms as needed)
 
+`netstat -an` shows all connected network sockets (all open ports) (-n means don't resolve hostnames, -a means show all)
+
+`ps -ef` lists all running processes 
+
+`lsof -i -n`lists the following: user running process, process ID, length running, process name
+ 
 WINDOWS:
