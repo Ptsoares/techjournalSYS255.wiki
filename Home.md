@@ -14,5 +14,9 @@ LINUX (CentOS):
 `ps -ef` lists all running processes 
 
 `lsof -i -n`lists the following: user running process, process ID, length running, process name
+
+`firewall-cmd --help` is a useful command to understand how to use the firewall through the terminal
+
+receiving mail history: `tail /var/log/maillog`
  
 WINDOWS:
