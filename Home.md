@@ -29,4 +29,6 @@ receiving mail history: `tail /var/log/maillog`
  
 `mkdir .ssh` will make a directory within the current directory called ".ssh"  
  
-`ip a` is the Linux equivalent of Windows' `ipconfig /all`
+`ip a` is the Linux equivalent of Windows' `ipconfig /all` 
+ 
+`ls -lrt` will list the most recently modified file at the bottom when listing
