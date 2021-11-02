@@ -1,9 +1,9 @@
 Welcome to the techjournalSYS255 wiki!
 
 
-Helpful Notes (Separate from lab work):
+Helpful Notes (Separate from lab work, mostly in class lecture and scripting work):
 
-LINUX (CentOS): 
+### LINUX (CentOS): 
  
 `grep -v '^#' /etc/postfix/main.cf |grep '.'` filters out commented lines and spaces in the config file, making it easier to see applied changes and lines that the system doesn't ignore in the file. 
  
@@ -19,4 +19,10 @@ LINUX (CentOS):
 
 receiving mail history: `tail /var/log/maillog`
  
-WINDOWS:
+### WINDOWS:  
+ 
+### LINUX (xUbuntu):
+
+`sudo apt update` will download metadata of available packages in the Ubuntu repository  
+
+`sudo apt upgrade` upgrades all available packages
