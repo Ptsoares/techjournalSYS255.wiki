@@ -32,3 +32,5 @@ receiving mail history: `tail /var/log/maillog`
 `ip a` is the Linux equivalent of Windows' `ipconfig /all` 
  
 `ls -lrt` will list the most recently modified file at the bottom when listing
+ 
+`chmod 600 ` + _filetype_ changes the mode to a stricter permission
