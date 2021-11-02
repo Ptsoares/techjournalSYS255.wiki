@@ -25,4 +25,8 @@ receiving mail history: `tail /var/log/maillog`
 
 `sudo apt update` will download metadata of available packages in the Ubuntu repository  
 
-`sudo apt upgrade` upgrades all available packages
+`sudo apt upgrade` upgrades all available packages  
+ 
+`mkdir .ssh` will make a directory within the current directory called ".ssh"  
+ 
+`ip a` is the Linux equivalent of Windows' `ipconfig /all`
