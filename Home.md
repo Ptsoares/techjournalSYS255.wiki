@@ -33,4 +33,6 @@ receiving mail history: `tail /var/log/maillog`
  
 `ls -lrt` will list the most recently modified file at the bottom when listing
  
-`chmod 600 ` + _filetype_ changes the mode to a stricter permission
+`chmod 600 ` + _filetype_ changes the mode to a stricter permission  
+ 
+`touch threatIntell.bash` creates a new file called threatIntell
