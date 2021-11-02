@@ -35,4 +35,6 @@ receiving mail history: `tail /var/log/maillog`
  
 `chmod 600 ` + _filetype_ changes the mode to a stricter permission  
  
-`touch threatIntell.bash` creates a new file called threatIntell
+`touch threatIntell.bash` creates a new file called threatIntell  
+ 
+`wget` + _URL_ will download the file from the URL location
