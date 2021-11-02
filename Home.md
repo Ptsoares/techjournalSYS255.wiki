@@ -39,4 +39,6 @@ receiving mail history: `tail /var/log/maillog`
  
 `wget` + _URL_ will download the file from the URL location  
  
-`sudo iptables -L -n` will list rules without resolving hostnames (in this case with the iptables ruleset used in the Week10 Classwork shown on the DNE-255 repository)
+`sudo iptables -L -n` will list rules without resolving hostnames (in this case with the iptables ruleset used in the Week10 Classwork shown on the DNE-255 repository)  
+ 
+`sudo iptables -F` will flush the file data (so it does not compound on itself when writing out the result)
