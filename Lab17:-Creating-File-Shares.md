@@ -12,6 +12,6 @@ Select "Manage", "Add Server", select the "DNS" tab, and enter the desired IP (I
  
 In Windows Server Manager, select ad01 and select "Tools" then "Group Policy Management".   
 
-# Problems and Troubleshooting 
+# Problems and Troubleshooting  
 
 # Tech Journal Questions 
