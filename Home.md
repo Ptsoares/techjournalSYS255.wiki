@@ -31,7 +31,7 @@ receiving mail history: `tail /var/log/maillog`
  
 `ip a` is the Linux equivalent of Windows' `ipconfig /all` 
  
-`ls -lrt` will list the most recently modified file at the bottom when listing
+`ls -lrt` will list the most recently modified file at the bottom when listing (**List** files in **Reverse** order by **Timestamp** or **LRT**)
  
 `chmod 600 ` + _filetype_ changes the mode to a stricter permission  
  
@@ -41,4 +41,40 @@ receiving mail history: `tail /var/log/maillog`
  
 `sudo iptables -L -n` will list rules without resolving hostnames (in this case with the iptables ruleset used in the Week10 Classwork shown on the DNE-255 repository)  
  
-`sudo iptables -F` will flush the file data (so it does not compound on itself when writing out the result)
+`sudo iptables -F` will flush the file data (so it does not compound on itself when writing out the result) 
+ 
+`top` is an interactive and live view of your current system- shows what applications are using the most memory and CPU (it is similar to task manager on Windows) 
+ 
+"ctrl + c" will **kill** a running process  
+ 
+"ctrl = z" **pauses** a process 
+ 
+`jobs` will show the process (ex. "`top` is stopped") 
+ 
+`%1` will bring the first process to the foreground (resuming it)
+ 
+`%2` will bring the second process to the foreground (resuming it)
+ 
+`fg` will bring the object to the foreground (ex. if you enter ctrl + z by accident to try and leave, except you've only put the nano file in the background, you haven't closed it) 
+ 
+"alt + u" is undo 
+ 
+"alt + e" is redo 
+ 
+`cd /` brings you to the root of the system (equivalent to "C:\") 
+ 
+Don't edit the boot file when a root user! 
+ 
+`df -h` lists hard drive usage in a human readable format 
+ 
+`ls etc/` lists out most configuration files 
+ 
+Don't change the permissions on the etc/shadow file 
+ 
+`ls proc/` is a sudo file system (shows process details) 
+ 
+`which EXECUTABLE` shows you where the file is located (the path) (ex. `which ls` or `which ip`) (EXECUTABLE would be replaced with the applicable executable)
+ 
+`ls tmp/` is the temporary directory which is deleted/cleared after reboot 
+ 
+`su - USER` switches user (USER would be replaced with a valid username)
