@@ -1,6 +1,5 @@
 Welcome to the techjournalSYS255 wiki!
 
-
 Helpful Notes (Separate from lab work, mostly in class lecture and scripting work):
 
 ### LINUX (CentOS): 
