@@ -76,4 +76,12 @@ Don't change the permissions on the etc/shadow file
  
 `ls tmp/` is the temporary directory which is deleted/cleared after reboot 
  
-`su - USER` switches user (USER would be replaced with a valid username)
+`su - USER` switches user (USER would be replaced with a valid username) 
+ 
+`history !INDEX` will re-run the command at that index in the history (INDEX would be replaced with the corresponding number in history) 
+ 
+some of the most important files on a linux device: `ls /etc/{passwd,group,hosts,resolv.conf,shadow}` (Note that /etc/shadow can only be edited by root) 
+ 
+`scp -r /HOSTDIR/ USER@SYSTEM:~/REMOTEDIR` (Replace CAPS variables with their values) - Copy files to another directory
+ 
+`file FILENAME` will give you information on the file, such as if it is a flat text file (Replace FILENAME with the file name) 
