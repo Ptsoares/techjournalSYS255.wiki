@@ -88,4 +88,6 @@ some of the most important files on a linux device: `ls /etc/{passwd,group,hosts
  
 `tail /var/log/syslog` will open the system logs, which is useful for troubleshooting errors 
  
-`service SERVICE restart` will restart the service, replacing the variable SERVICE with the appropriate service
+`service SERVICE restart` will restart the service, replacing the variable SERVICE with the appropriate service  
+ 
+`cd ..` will navigate you back a directory
