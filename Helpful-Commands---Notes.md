@@ -84,4 +84,6 @@ some of the most important files on a linux device: `ls /etc/{passwd,group,hosts
  
 `scp -r /HOSTDIR/ USER@SYSTEM:~/REMOTEDIR` (Replace CAPS variables with their values) - Copy files to another directory
  
-`file FILENAME` will give you information on the file, such as if it is a flat text file (Replace FILENAME with the file name) 
+`file FILENAME` will give you information on the file, such as if it is a flat text file (Replace FILENAME with the file name)  
+ 
+`tail /var/log/syslog` will open the system logs, which is useful for troubleshooting errors
