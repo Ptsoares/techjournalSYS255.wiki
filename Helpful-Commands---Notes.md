@@ -86,4 +86,6 @@ some of the most important files on a linux device: `ls /etc/{passwd,group,hosts
  
 `file FILENAME` will give you information on the file, such as if it is a flat text file (Replace FILENAME with the file name)  
  
-`tail /var/log/syslog` will open the system logs, which is useful for troubleshooting errors
+`tail /var/log/syslog` will open the system logs, which is useful for troubleshooting errors 
+ 
+`service SERVICE restart` will restart the service, replacing the variable SERVICE with the appropriate service
